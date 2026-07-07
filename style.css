@@ -1,15 +1,24 @@
+/* @font-face {
+    font-family: "Arizona Flare";
+    src: url("https://exa.ai/fonts/ABCArizonaFlare-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+} */
+
 body {
     font-family: "Times New Roman", Times, serif;
     background-color: #f8f8f8;
     color: #262626;
     /* text-neutral-800 */
+    font-size: 18px;
+    line-height: 1.55;
     margin: 0;
 }
 
 /* Layout */
 .container {
-    max-width: 44rem;
-    /* max-w-3xl */
+    max-width: 58rem;
     margin-left: auto;
     margin-right: auto;
     padding: 3rem 1.5rem;
@@ -50,12 +59,9 @@ body {
 
 .logo {
     font-size: 1.875rem;
-    /* text-3xl */
     line-height: 2.25rem;
-    font-weight: 700;
-    /* font-bold */
-    letter-spacing: -0.05em;
-    /* tracking-tighter */
+    font-weight: 400;
+    letter-spacing: 0;
     text-decoration: none;
     color: inherit;
 }
@@ -123,13 +129,10 @@ body {
 }
 
 .home-title {
-    font-size: 4.5rem;
-    /* text-7xl */
+    font-size: 3.75rem;
     line-height: 1;
     font-weight: 400;
-    /* font-normal */
-    letter-spacing: -0.025em;
-    /* tracking-tight */
+    letter-spacing: 0;
     margin-bottom: 2rem;
     /* mb-8 */
     margin-top: 0;
@@ -137,20 +140,24 @@ body {
 
 @media (min-width: 768px) {
     .home-title {
-        font-size: 3rem;
-        /* md:text-5xl */
+        font-size: 4.5rem;
     }
 }
 
 .page-title {
-    font-size: 2.25rem;
-    /* text-4xl */
-    line-height: 2.5rem;
+    font-size: 2.5rem;
+    line-height: 1.1;
     font-weight: 400;
-    letter-spacing: -0.025em;
+    letter-spacing: 0;
     margin-bottom: 1.5rem;
     /* mb-6 */
     margin-top: 0;
+}
+
+@media (min-width: 768px) {
+    .page-title {
+        font-size: 3rem;
+    }
 }
 
 .intro-text {
@@ -165,8 +172,7 @@ body {
 
 @media (min-width: 768px) {
     .intro-text {
-        font-size: 1.25rem;
-        /* md:text-xl */
+        font-size: 1.45rem;
     }
 }
 
@@ -179,6 +185,18 @@ body {
     margin-top: 0;
 }
 
+.content-section {
+    margin-bottom: 5rem;
+}
+
+.content-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-header {
+    margin-bottom: 2rem;
+}
+
 .article-list {
     display: flex;
     flex-direction: column;
@@ -186,26 +204,49 @@ body {
     /* space-y-10 */
 }
 
-.article-title-home {
-    font-size: 2.25rem;
-    /* text-4xl */
-    font-weight: 400;
-    letter-spacing: -0.025em;
-    margin: 0;
+.compact-article-list {
+    gap: 1.75rem;
+}
+
+.compact-article-list > article {
+    margin-left: 0.75rem;
+}
+
+@media (min-width: 768px) {
+    .intro-section {
+        max-width: 54rem;
+    }
+
+    #blog .section-header,
+    #blog .article-list {
+        max-width: 52rem;
+    }
+
+    #projects .section-header,
+    #projects .article-list {
+        max-width: 50rem;
+    }
+
+    #notes .section-header,
+    #notes .article-list {
+        max-width: 48rem;
+    }
+
+    .compact-article-list > article {
+        margin-left: 1.75rem;
+    }
 }
 
 .article-title {
-    font-size: 1.25rem;
-    /* text-xl */
-    font-weight: 500;
-    /* font-medium */
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.15;
     margin: 0;
 }
 
 @media (min-width: 768px) {
     .article-title {
-        font-size: 1.5rem;
-        /* md:text-2xl */
+        font-size: 1.875rem;
     }
 }
 
@@ -221,7 +262,15 @@ body {
 .article-desc {
     color: #525252;
     /* text-neutral-600 */
+    font-size: 1.1rem;
+    line-height: 1.4;
     margin-top: 0.25rem;
     /* mt-1 */
     margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+    .article-desc {
+        font-size: 1.25rem;
+    }
 }

@@ -36,29 +36,179 @@
                 <h1 class="home-title">Ciao,</h1>
                 <p class="intro-text">
                     I'm a physicist interested in machine learning, statistical physics, world modelling, reinforcement
-                    learning and
-                    biotech. I waste lots of time coding things of no use, but sometimes they become useful.
+                    learning and biotech.
                 </p>
             </section>
 
-            <!-- Navigation Section -->
-            <section>
+            <section id="blog" class="content-section">
                 <hr class="divider">
-                <div class="article-list">
+                <div class="section-header">
+                    <h2 class="page-title">Blog</h2>
+                    <p class="intro-text">
+                        A collection of high-quality scientific blog posts that on a variety of topics.<br> Pochi ma
+                        buoni.
+                    </p>
+                </div>
+
+                <div class="article-list compact-article-list">
                     <article>
-                        <h2 class="article-title-home">
-                            <a href="blog.html" class="article-link">Blog</a>
-                        </h2>
+                        <h3 class="article-title">
+                            <a href="https://Francesco215.github.io/Bayes-bandit" class="article-link">What is Curiosity? Mathematically?</a>
+                        </h3>
+                        <p class="article-desc">A blog post where I explain how curiosity arises naturally from math in RL settings</p>
                     </article>
                     <article>
-                        <h2 class="article-title-home">
-                            <a href="projects.html" class="article-link">Projects</a>
-                        </h2>
+                        <h3 class="article-title">
+                            <a href="https://francesco215.github.io/autoregressive_diffusion/"
+                                class="article-link">Oniris</a>
+                        </h3>
+                        <p class="article-desc">A small story about building a long-context World Model with no
+                            money.</p>
                     </article>
                     <article>
-                        <h2 class="article-title-home">
-                            <a href="notes.html" class="article-link">Notes</a>
-                        </h2>
+                        <h3 class="article-title">
+                            <a href="https://francesco215.github.io/Language_CA/" class="article-link">Requirements
+                                for Self-Organization</a>
+                        </h3>
+                        <p class="article-desc">What do you need to have a structure emerge spontaneously?</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://francesco215.github.io/logistic_map/" class="article-link">Logistic
+                                Map</a>
+                        </h3>
+                        <p class="article-desc">A tour de force on chaotic systems, fractals and
+                            renormalization group.</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://francesco215.github.io/Masters_thesis/topology.html"
+                                class="article-link">What does Topology have to do with Physics?</a>
+                        </h3>
+                        <p class="article-desc">A short blog post on some of the links between topology and
+                            physics.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="projects" class="content-section">
+                <hr class="divider">
+                <div class="section-header">
+                    <h2 class="page-title">Projects</h2>
+                    <p class="intro-text">
+                        A collection of some of my projects. Here you will find anything: Research projects, small
+                        SaaS companies with some paying customers, some actual papers, error propagation libraries and
+                        more!
+                    </p>
+                </div>
+
+                <div class="article-list compact-article-list">
+                    <article>
+                        <h3 class="article-title">
+                            <a href="http://www.noteician.com" class="article-link">Noteician</a>
+                        </h3>
+                        <p class="article-desc">Automating doctor reports to save them time. We have users and
+                            are scaling up.</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://github.com/francesco215/Q-prob" class="article-link">Probabilistic
+                                Q-learning</a>
+                        </h3>
+                        <p class="article-desc">A way of doing first-principles off-policy RL by treating
+                            Q-values as probability distrubuitions that I developed during a weekend</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://github.com/francesco215/logvar_diffusion" class="article-link">Logvar
+                                Diffusion</a>
+                        </h3>
+                        <p class="article-desc">A weekend project where I developed a diffusion modelling
+                            paradigm capable of estimating the confidence of his prediction</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://francesco215.github.io/Screenshots" class="article-link">Screenshot
+                                Blog</a>
+                        </h3>
+                        <p class="article-desc">A collection of thoughts that can fit in a Screenshot</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://letteraunica.github.io/neural_cellular_automata/"
+                                class="article-link">Adversarial Takeover of Neural Cellular Automata</a>
+                        </h3>
+                        <p class="article-desc">A paper in collaboration with Google and Allen Discovery center
+                            researchers, showing how to change an organism's properties by altering some of its cells.
+                        </p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://github.com/Francesco215/neural_env" class="article-link">Neural
+                                Environment</a>
+                        </h3>
+                        <p class="article-desc">Code to quickly and efficiently train diffusion-based neural
+                            environments with just 500 lines of code.</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://github.com/Francesco215/text-diffusion"
+                                class="article-link">Text-Diffusion</a>
+                        </h3>
+                        <p class="article-desc">Generates text with diffusion models. A reproduction of the
+                            "Continous Diffusion for Categorical Data" paper by Deepmind.</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://github.com/LetteraUnica/menzalib" class="article-link">Menzalib</a>
+                        </h3>
+                        <p class="article-desc">A Python library for processing data from electronic
+                            instrumentation, calculating uncertainty, and outputting results to LaTeX.</p>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://github.com/Dirac231/BCHamming" class="article-link">Quantum Hamming and
+                                Reed-Solomon error correction</a>
+                        </h3>
+                        <p class="article-desc">A repository for the Europe Qiskit Hackathon 2021, focusing on
+                            repurposing classic error correction codes for quantum systems.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="notes" class="content-section">
+                <hr class="divider">
+                <div class="section-header">
+                    <h2 class="page-title">Notes</h2>
+                    <p class="intro-text">
+                        Some notes from my university days, they are all in Italian.
+                    </p>
+                </div>
+
+                <div class="article-list compact-article-list">
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://raw.githubusercontent.com/Francesco215/appunti/master/quaderni/Fisica%20Statistica_compressed.pdf"
+                                class="article-link">Statistical Physics</a>
+                        </h3>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://raw.githubusercontent.com/Francesco215/appunti/master/quaderni/Interazione%20Radiazione-Materia_compressed.pdf"
+                                class="article-link">Quantum theory of Light</a>
+                        </h3>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://raw.githubusercontent.com/Francesco215/appunti/master/quaderni/Fisica%20dello%20stato%20solido.pdf"
+                                class="article-link">Solid state physics</a>
+                        </h3>
+                    </article>
+                    <article>
+                        <h3 class="article-title">
+                            <a href="https://raw.githubusercontent.com/Francesco215/appunti/master/quaderni/Computazione%20Quantistica.pdf"
+                                class="article-link">Quantum computing</a>
+                        </h3>
                     </article>
                 </div>
             </section>
