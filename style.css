@@ -274,3 +274,43 @@ body {
         font-size: 1.25rem;
     }
 }
+
+/* Blog series: one entry with its posts indented below */
+.series-list {
+    list-style: none;
+    margin: 1.1rem 0 0 2.5rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.series-post-title {
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.series-post-desc {
+    color: #525252;
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0.15rem 0 0;
+}
+
+@media (min-width: 768px) {
+    .series-post-title {
+        font-size: 1.5rem;
+    }
+
+    .series-post-desc {
+        font-size: 1.125rem;
+    }
+}
+
+@media (max-width: 639px) {
+    .series-list {
+        margin-left: 1.25rem;
+    }
+}
