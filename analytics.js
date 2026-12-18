@@ -1,7 +1,7 @@
 // Set only the portfolio's public project token and matching ingestion host.
 // Leave the token empty to disable all PostHog requests.
 (() => {
-    const token = "";
+    const token = "phc_Bj96edyNGFvqqXibg5aFKAVqX3BAwAQAq6UFwbUUcUcQ";
     const host = "https://eu.i.posthog.com";
 
     if (!token || location.hostname !== "francesco-sacco.com" ||
